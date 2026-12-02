@@ -76,6 +76,7 @@ Skills are reusable markdown-based instructions that extend Claude Code's capabi
 - [Claude Code Tresor](https://github.com/alirezarezvani/claude-code-tresor) - Collection of autonomous skills, expert agents, slash commands, and prompts for Claude Code. ![GitHub Repo stars](https://img.shields.io/github/stars/alirezarezvani/claude-code-tresor)
 - [BMAD Method Skills](https://github.com/aj-geddes/claude-code-bmad-skills) - BMAD Method skills for Claude Code with auto-detection, memory integration, and slash commands. ![GitHub Repo stars](https://img.shields.io/github/stars/aj-geddes/claude-code-bmad-skills)
 - [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) - Configuration framework enhancing Claude Code with specialized commands, cognitive personas, and development methodologies. ![GitHub Repo stars](https://img.shields.io/github/stars/SuperClaude-Org/SuperClaude_Framework)
+- [Kite](https://github.com/kitedotnew/kite-agent-plugins) - Claude Code plugin and skill that connects to Kite's hosted MCP server so Claude draws editable frames, text and components on a shared design canvas ![GitHub Repo stars](https://img.shields.io/github/stars/kitedotnew/kite-agent-plugins)
 
 ## MCP Servers
 

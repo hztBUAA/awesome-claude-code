@@ -155,6 +155,7 @@ Tools that extend or complement the Claude Code CLI experience.
 - [Claude Squad](https://github.com/smtg-ai/claude-squad) - Manage multiple AI terminal agents like Claude Code, Aider, Codex, OpenCode, and Amp simultaneously. ![GitHub Repo stars](https://img.shields.io/github/stars/smtg-ai/claude-squad)
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) - Get 10x more out of Claude Code, Codex, or any coding agent with kanban-style task management. ![GitHub Repo stars](https://img.shields.io/github/stars/BloopAI/vibe-kanban)
 - [Agents (wshobson)](https://github.com/wshobson/agents) - Intelligent automation and multi-agent orchestration for Claude Code. ![GitHub Repo stars](https://img.shields.io/github/stars/wshobson/agents)
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway with an Anthropic-compatible endpoint for Claude Code, key-pool failover, rate limits, and prepaid usage billing ![GitHub Repo stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel)
 
 ## GUI and Remote Clients
 

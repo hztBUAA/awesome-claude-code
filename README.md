@@ -77,6 +77,8 @@ Skills are reusable markdown-based instructions that extend Claude Code's capabi
 - [BMAD Method Skills](https://github.com/aj-geddes/claude-code-bmad-skills) - BMAD Method skills for Claude Code with auto-detection, memory integration, and slash commands. ![GitHub Repo stars](https://img.shields.io/github/stars/aj-geddes/claude-code-bmad-skills)
 - [SuperClaude Framework](https://github.com/SuperClaude-Org/SuperClaude_Framework) - Configuration framework enhancing Claude Code with specialized commands, cognitive personas, and development methodologies. ![GitHub Repo stars](https://img.shields.io/github/stars/SuperClaude-Org/SuperClaude_Framework)
 
+- [lidnight-claude-plugin](https://github.com/whereisdw/lidnight-claude-plugin) - Companion Claude Code plugin for Lidnight that keeps Apple Silicon MacBooks awake with the lid closed during long runs and auto-sleeps when work ends ![GitHub Repo stars](https://img.shields.io/github/stars/whereisdw/lidnight-claude-plugin)
+
 ## MCP Servers
 
 The Model Context Protocol (MCP) allows Claude Code to interact with external tools and data sources. Below are popular MCP servers organized by category.
